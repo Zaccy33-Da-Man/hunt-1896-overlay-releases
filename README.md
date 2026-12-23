@@ -21,8 +21,8 @@
 
 | Keys | Does |
 |---|---|
-| **Ctrl+Shift+O** | Show / hide the overlay |
-| **Ctrl+Shift+L** | Toggle click-through (clicks pass through to the game) |
-| **Ctrl+Shift+M** | Cycle map |
-| **Ctrl+Shift+=** / **Ctrl+Shift+-** | Lobby kills + / − |
-| **Ctrl+Shift+1** – **Ctrl+Shift+4** | Choke Bomb / Hunter Burn / Boss Banish / Dark Sight Boost timers |
+| **Ctrl+Alt+O** | Show / hide the overlay |
+| **Ctrl+Alt+L** | Toggle click-through (clicks pass through to the game) |
+| **Ctrl+Alt+M** | Cycle map |
+| **Ctrl+Alt+=** / **Ctrl+Alt+-** | Lobby kills + / − |
+| **Ctrl+Alt+1** – **Ctrl+Alt+4** | Choke Bomb / Hunter Burn / Boss Banish / Dark Sight Boost timers |
